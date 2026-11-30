@@ -16,8 +16,8 @@ configure<LibraryExtension> {
 }
 
 dependencies {
-    implementation("es.joshluq.kit:foundationkit:2.0.0")
-    testImplementation("es.joshluq.kit:foundationkit-testing:2.0.0")
+    implementation("es.joshluq.kit:foundationkit:2.1.0")
+    testImplementation("es.joshluq.kit:foundationkit-testing:2.1.0")
 }
 
 pluginkitQuality {
